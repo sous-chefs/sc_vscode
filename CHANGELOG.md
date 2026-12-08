@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the vscode cookbook.
 
+## [3.0.1](https://github.com/sous-chefs/sc_vscode/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([a1e04fb](https://github.com/sous-chefs/sc_vscode/commit/a1e04fb87df669bf1fa260c4081910eef87d90ea))
+
 ## [3.0.0](https://github.com/sous-chefs/sc_vscode/compare/v2.0.13...v3.0.0) (2026-11-12)
 
 
